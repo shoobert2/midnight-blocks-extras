@@ -1,0 +1,36 @@
+/* Midnight Blocks extras: optional userChrome.css for the Midnight Blocks Firefox theme.
+   Install the theme first, then follow the steps in README.md. */
+
+/* Recessed address pill. Extra :root repeats make this win over Firefox's own rules. */
+:root:root:root#main-window #urlbar:not([breakout-extend]) #urlbar-background,
+:root:root:root#main-window #urlbar:not([breakout-extend]) .urlbar-background {
+  box-shadow:
+    inset 0 3px 7px rgba(0, 0, 0, 0.8),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.35),
+    0 1px 0 rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Thinner focus ring when you click in the address bar */
+:root:root:root#main-window #urlbar[focused] #urlbar-background,
+:root:root:root#main-window #urlbar[focused] .urlbar-background {
+  outline-width: 1px !important;
+  outline-offset: 0 !important;
+}
+
+/* Optional glass reflection on the address pill (off by default).
+   To try it, delete the comment markers around the rule below.
+:root:root:root#main-window #urlbar:not([breakout-extend]) .urlbar-background {
+  background-image: linear-gradient(115deg, rgba(255,255,255,0.07) 0 30%, transparent 30.3%) !important;
+}
+*/
+
+/* Active tab: raised capsule, 65% see-through gradient, soft drop shadow and a rim light along the top edge.
+   To change how see-through it is, edit the two 0.65 values below (1 = solid, 0.5 = half see-through). */
+:root:root:root#main-window .tabbrowser-tab[selected] .tab-background {
+  background-color: transparent !important;
+  background-image: linear-gradient(to bottom, rgba(62, 78, 120, 0.65), rgba(30, 40, 68, 0.65)) !important;
+  box-shadow:
+    0 3px 6px rgba(0, 0, 0, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32),
+    inset 0 2px 4px -1px rgba(255, 255, 255, 0.10) !important;
+}
