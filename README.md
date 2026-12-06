@@ -33,3 +33,7 @@ Delete `userChrome.css` from the `chrome` folder and restart Firefox.
 - Made and tested on Firefox 161 (Nova design) on Windows 11. I haven't tested other versions or systems.
 - It relies on Firefox's internal element names, so a future Firefox update could break it. The theme itself would be unaffected.
 - If nothing changes after step 7, double-check that the preference in step 2 is `true` and that the file is named exactly `userChrome.css` (not `userChrome.css.txt`).
+
+## License
+
+Licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/), the same as the Midnight Blocks theme. You can use and modify it, just credit the original.
